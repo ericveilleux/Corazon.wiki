@@ -1,7 +1,7 @@
 Welcome to the Corazon wiki!
 
 I wanted to have a name that represents what I consider the most important part of any software system: the domain model.
-_Corazon_ means > heart in Spanish.  It will help you build rich and expressive domain models, which are the heart of your software systems.
+_Corazon_ means **heart** in Spanish.  It will help you build rich and expressive domain models, which are the heart of your software systems.
 
 This project builds upon multiple years of experience trying to build a generic-purpose Domain-Driven library with all the best practices in the industry to help build rich domain models.
 
